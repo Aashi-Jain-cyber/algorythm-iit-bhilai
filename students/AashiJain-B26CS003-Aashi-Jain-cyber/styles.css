@@ -84,7 +84,7 @@ body {
     color: #a4b0c6;
     line-height: 1.7;
 }
-.interest-container {
+.interestcont {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 20px;
